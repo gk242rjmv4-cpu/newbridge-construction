@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Newbridge Construction Company</title>
+  <meta name="description" content="Contact Newbridge Construction Company in Mechanicsville, VA. Reach Scott Crow for estimates and project inquiries at (804) 798-2870." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.33.0/dist/tabler-icons.min.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <a href="index.html" class="nav-logo">NEWBRIDGE<br><span>CONSTRUCTION</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="contact.html" class="active">Contact Us</a></li>
+    </ul>
+    <button class="nav-hamburger" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-inner">
+      <p class="eyebrow">Get in touch</p>
+      <h1>Contact Us</h1>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section" style="background: var(--cream);">
+    <div class="section-inner">
+      <p class="section-label">Reach out</p>
+      <h2>Let&rsquo;s Discuss Your Project</h2>
+      <div class="divider"></div>
+      <div class="contact-grid">
+
+        <!-- INFO COLUMN -->
+        <div>
+          <div class="contact-info">
+            <div class="contact-row">
+              <div class="contact-row-icon"><i class="ti ti-map-pin"></i></div>
+              <div class="contact-row-text">
+                <strong>Office Address</strong>
+                <span>8634 New Ashcake Road<br>Mechanicsville, VA 23116</span>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-row-icon"><i class="ti ti-phone"></i></div>
+              <div class="contact-row-text">
+                <strong>Office Phone</strong>
+                <a href="tel:8047982870">(804) 798-2870</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-row-icon"><i class="ti ti-device-fax"></i></div>
+              <div class="contact-row-text">
+                <strong>Fax</strong>
+                <span>(804) 798-3453</span>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-row-icon"><i class="ti ti-mail"></i></div>
+              <div class="contact-row-text">
+                <strong>Email</strong>
+                <a href="mailto:newbridgeconstruction@comcast.net">newbridgeconstruction@comcast.net</a>
+              </div>
+            </div>
+            <div class="contact-row">
+              <div class="contact-row-icon"><i class="ti ti-world"></i></div>
+              <div class="contact-row-text">
+                <strong>Plaster &amp; EIFS Division</strong>
+                <a href="http://www.richmondplaster.com" target="_blank" rel="noopener">richmondplaster.com</a>
+              </div>
+            </div>
+          </div>
+
+          <hr class="contact-divider" style="margin: 1.75rem 0;" />
+
+          <!-- TEAM -->
+          <div class="contact-team">
+            <h4>Our Team</h4>
+            <div class="team-member">
+              <div class="team-avatar" style="background: var(--gold); color: var(--navy);">BC</div>
+              <div class="team-member-info">
+                <strong>Bill Crow</strong>
+                <span>President</span>
+              </div>
+            </div>
+            <div class="team-member">
+              <div class="team-avatar">SC</div>
+              <div class="team-member-info">
+                <strong>Scott Crow</strong>
+                <span>Estimator / Project Manager</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- FORM COLUMN -->
+        <div>
+          <div style="background: #fff; border: 0.5px solid var(--border); padding: 2rem; border-radius: 2px;">
+            <h3 style="font-family: 'Oswald', sans-serif; font-size: 20px; color: var(--navy); margin-bottom: 1.5rem;">Send Us a Message</h3>
+            <form class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="first-name">First Name</label>
+                  <input type="text" id="first-name" name="first-name" placeholder="John" required />
+                </div>
+                <div class="form-field">
+                  <label for="last-name">Last Name</label>
+                  <input type="text" id="last-name" name="last-name" placeholder="Smith" required />
+                </div>
+              </div>
+              <div class="form-field">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="john@company.com" required />
+              </div>
+              <div class="form-field">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="(804) 555-0100" />
+              </div>
+              <div class="form-field">
+                <label for="project-type">Project Type</label>
+                <select id="project-type" name="project-type">
+                  <option value="" disabled selected>Select a project type</option>
+                  <option>Office Building</option>
+                  <option>School / University</option>
+                  <option>Hospital / Healthcare</option>
+                  <option>Bank / Financial</option>
+                  <option>Restaurant</option>
+                  <option>Church / Worship Space</option>
+                  <option>Car Dealership</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="message">Tell Us About Your Project</label>
+                <textarea id="message" name="message" placeholder="Describe your project, timeline, and any specific services you need&hellip;" required></textarea>
+              </div>
+              <button type="submit" class="btn-primary" style="width: 100%; text-align: center; padding: 0.85rem;">Send Message</button>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP EMBED PLACEHOLDER -->
+  <section style="background: var(--navy); padding: 0; line-height: 0;">
+    <iframe
+      title="Newbridge Construction location"
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3161.1!2d-77.3635!3d37.6079!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzfCsDM2JzI4LjQiTiA3N8KwMjEnNDguNiJX!5e0!3m2!1sen!2sus!4v1600000000000"
+      width="100%"
+      height="280"
+      style="border: 0; filter: grayscale(1) contrast(1.1) opacity(0.7);"
+      allowfullscreen=""
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">NEWBRIDGE<br><span>CONSTRUCTION</span></a>
+        <p>Serving building owners, contractors, developers, and facilities managers in the Richmond, VA area for over 30 years.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="http://www.richmondplaster.com" target="_blank" rel="noopener">richmondplaster.com ↗</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <address>
+          8634 New Ashcake Road<br>
+          Mechanicsville, VA 23116<br><br>
+          <a href="tel:8047982870">(804) 798-2870</a><br>
+          Fax: (804) 798-3453<br>
+          <a href="mailto:newbridgeconstruction@comcast.net">newbridgeconstruction@comcast.net</a>
+        </address>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Newbridge Construction Company. All rights reserved.</p>
+      <p>Mechanicsville, VA &mdash; <a href="http://www.richmondplaster.com" target="_blank" rel="noopener">richmondplaster.com</a></p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
